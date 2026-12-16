@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/VishwanathArchakMR/VishwanathArchakMR/main/assets/nexusact.svg" width="100%" alt="NexusAct project banner" />
+
+[Developer portfolio](https://github.com/VishwanathArchakMR) · [Project atlas](https://github.com/VishwanathArchakMR/VishwanathArchakMR/blob/main/PROJECTS.md)
+
+</div>
+
 # NexusAct — Graph-Native AI That Investigates, Simulates, and Acts
 
 [![NexusAct CI](https://github.com/VishwanathArchakMR/NexusAct/actions/workflows/ci.yml/badge.svg)](https://github.com/VishwanathArchakMR/NexusAct/actions/workflows/ci.yml)
