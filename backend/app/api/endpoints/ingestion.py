@@ -983,11 +983,12 @@ def get_file_content(
             m_rows = graph_client.query(
                 """
                 MATCH (m:Module)
-                WHERE m.path = $p OR m.name = $p OR m.name CONTAINS $stem
+                WHERE m.path = $p OR m.name = $module OR m.id = ('mod:' + $module)
                 RETURN m.id, m.name
+                ORDER BY CASE WHEN m.path = $p THEN 0 ELSE 1 END, m.id
                 LIMIT 1
                 """,
-                params={"p": clean_rel, "stem": target_file.stem},
+                params={"p": clean_rel, "module": str(Path(clean_rel).with_suffix("")).replace("/", ".")},
                 graph_name=record.graph_name,
             )
             if m_rows:
